@@ -54,4 +54,81 @@ I'm a B.Tech student in Artificial Intelligence and Data Science with an interes
 
 ### Cloud, Linux & DevOps
 <p>
-  <img src="https://skillic
+  <img src="https://skillicons.dev/icons?i=linux,redhat,aws,docker,ansible"/>
+</p>
+
+### Databases & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,git,github,vscode"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 01. ADIRA
+**My first featured project**
+
+A project showcased in my portfolio. I'm highlighting it as the first project in my developer journey.
+
+### 02. AI-Powered Document to Alpaca Dataset Converter
+
+- Built a document-processing platform for converting documents into structured Alpaca-formatted datasets.
+- Integrated Google Gemini API for intelligent document chunking and text generation.
+- Developed application workflows using Next.js, FastAPI and Supabase.
+- Designed the solution to support LLM fine-tuning dataset preparation.
+
+**Technologies:** Python · FastAPI · Next.js · Supabase · Google Gemini API
+
+### 03. AI-Based Log Analyzer
+
+- Developed a Linux-based system log monitoring and analysis project.
+- Parsed system logs to identify login attempts and IP activity.
+- Applied Isolation Forest for anomaly detection.
+- Designed alerts for suspicious system activity.
+
+**Technologies:** Python · Linux · Machine Learning · Isolation Forest
+
+---
+
+## 🏆 Achievements & Experience
+
+- 💼 Completed internships at Altrosyn Technologies and Datheon Technologies.
+- 📄 IEEE publication: "LLM Conversion from Documents" at IEEE CNC 2025.
+- ☁️ Mentored 10 students for the AWS Cloud Practitioner exam.
+- 🌐 Volunteered with the AWS Cloud Club.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=balajikarthick22&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balajikarthick22&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=balajikarthick22&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🌐 Portfolio & Contact
+
+<p align="center">
+  <a href="https://balajikarthick22.github.io/">
+    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+- 📧 Email: Balajikarthick2005@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/balajikarthick
+- 🐙 GitHub: https://github.com/balajikarthick22
+
+---
+
+<p align="center">
+  <b>Building. Learning. Innovating.</b>
+  <br/>
+  Thanks for visiting my profile! ⭐
+</p>
